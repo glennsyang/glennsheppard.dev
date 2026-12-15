@@ -1,6 +1,7 @@
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 const init = () => {
+  document.body.classList.add("reveal-active");
   const targets = document.querySelectorAll<HTMLElement>(".reveal, .reveal-left, .reveal-right");
 
   if (reduceMotion || !("IntersectionObserver" in window)) {

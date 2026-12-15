@@ -12,6 +12,10 @@ const projects = (await getCollection("projects")).toSorted(
   <div class="container-x">
     <div class="project-wrapper">
       <Title title="Projects" />
+      <p class="projects-intro">
+        A selection of shipped products and production work across web and
+        mobile.
+      </p>
       {projects.map((project) => (
         <ProjectCard project={project} />
       ))}
