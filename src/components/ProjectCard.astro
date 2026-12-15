@@ -33,7 +33,9 @@ const { title, info, info2, url, repo, img } = project.data;
       <div class="project-card__body">
         <h3 class="project-card__title">{title}</h3>
         <p class="project-card__info">{info}</p>
-        {info2 && <p class="project-card__info project-card__info--detail">{info2}</p>}
+        {info2 && (
+          <p class="project-card__info project-card__info--detail">{info2}</p>
+        )}
         <div class="project-card__actions">
           <a
             target="_blank"

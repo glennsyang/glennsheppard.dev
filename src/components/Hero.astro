@@ -3,9 +3,7 @@ import { getCollection, getEntry } from "astro:content";
 
 const hero = await getEntry("hero", "main");
 const projectTitles = (await getCollection("projects"))
-  .toSorted(
-    (first, second) => first.data.order - second.data.order,
-  )
+  .toSorted((first, second) => first.data.order - second.data.order)
   .map((project) => project.data.title)
   .slice(0, 3);
 
@@ -21,9 +19,7 @@ const { title, name, subtitle, cta } = hero.data;
     <div class="hero-shell">
       <div class="hero-content">
         <h1 class="hero-title">
-          {title}
-          {" "}
-          <span class="text-color-main">{name}</span>
+          {title} <span class="text-color-main">{name}</span>
           <br />
           {subtitle}
         </h1>
@@ -32,8 +28,12 @@ const { title, name, subtitle, cta } = hero.data;
           mobile platforms.
         </p>
         <div class="hero-cta">
-          <a class="cta-btn cta-btn--hero" href="#projects">{cta}</a>
-          <a class="cta-btn cta-btn--ghost" href="#contact">Contact Me</a>
+          <a class="cta-btn cta-btn--hero" href="#projects">
+            {cta}
+          </a>
+          <a class="cta-btn cta-btn--ghost" href="#contact">
+            Contact Me
+          </a>
         </div>
       </div>
       <div class="hero-graphic" aria-hidden="true">
