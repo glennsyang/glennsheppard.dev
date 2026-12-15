@@ -1,8 +1,13 @@
 ---
-import Reveal from "./Reveal.astro";
-import { getEntry } from "astro:content";
+import { getCollection, getEntry } from "astro:content";
 
 const hero = await getEntry("hero", "main");
+const projectTitles = (await getCollection("projects"))
+  .toSorted(
+    (first, second) => first.data.order - second.data.order,
+  )
+  .map((project) => project.data.title)
+  .slice(0, 3);
 
 if (!hero) {
   throw new Error("Missing hero content entry");
@@ -13,20 +18,36 @@ const { title, name, subtitle, cta } = hero.data;
 
 <section id="hero" class="jumbotron">
   <div class="container-x">
-    <Reveal direction="left" delay={500}>
-      <h1 class="hero-title">
-        {title}
-        <span class="text-color-main">{name}</span>
-        <br />
-        {subtitle}
-      </h1>
-    </Reveal>
-    <Reveal direction="left" delay={1000}>
-      <p class="hero-cta">
-        <a class="cta-btn cta-btn--hero" href="#about">
-          {cta}
-        </a>
-      </p>
-    </Reveal>
+    <div class="hero-shell">
+      <div class="hero-content">
+        <h1 class="hero-title">
+          {title}
+          {" "}
+          <span class="text-color-main">{name}</span>
+          <br />
+          {subtitle}
+        </h1>
+        <p class="hero-lead">
+          I design and ship fast, reliable software experiences across web and
+          mobile platforms.
+        </p>
+        <div class="hero-cta">
+          <a class="cta-btn cta-btn--hero" href="#projects">{cta}</a>
+          <a class="cta-btn cta-btn--ghost" href="#contact">Contact Me</a>
+        </div>
+      </div>
+      <div class="hero-graphic" aria-hidden="true">
+        <div class="hero-graphic__layer hero-graphic__layer--a"></div>
+        <div class="hero-graphic__layer hero-graphic__layer--b"></div>
+        <div class="hero-graphic__layer hero-graphic__layer--c"></div>
+        <div class="hero-graphic__grid"></div>
+        <div class="hero-graphic__ring"></div>
+        <div class="hero-graphic__labels">
+          {projectTitles.map((projectTitle) => (
+            <span>{projectTitle}</span>
+          ))}
+        </div>
+      </div>
+    </div>
   </div>
 </section>
