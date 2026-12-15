@@ -13,5 +13,5 @@ export default defineConfig({
   env: {
     builtin: true,
   },
-  ignorePatterns: ["dist", ".astro"],
+  ignorePatterns: ["dist", ".astro", ".github/skills/impeccable", ".github/agents"],
 });
