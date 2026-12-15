@@ -18,3 +18,7 @@ pnpm-debug.log*
 
 # macOS
 .DS_Store
+
+# local Copilot/Impeccable machine config
+.claude/
+.impeccable/config.local.json

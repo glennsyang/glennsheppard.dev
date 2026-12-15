@@ -1,0 +1,254 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-15T19:17:51.000Z",
+  "title": "Design System: Glenn Sheppard Portfolio",
+  "extensions": {
+    "colorMeta": {
+      "primary": {
+        "role": "primary",
+        "displayName": "Beacon Blue",
+        "canonical": "#0250b0",
+        "tonalRamp": [
+          "#0a1f3a",
+          "#0b2f56",
+          "#0b3f72",
+          "#0a4f8e",
+          "#0250b0",
+          "#2e79cf",
+          "#73ace6",
+          "#c7e4f8"
+        ]
+      },
+      "secondary": {
+        "role": "secondary",
+        "displayName": "Current Teal-Blue",
+        "canonical": "#016fa2",
+        "tonalRamp": [
+          "#072433",
+          "#09384c",
+          "#0a4c65",
+          "#0a6184",
+          "#016fa2",
+          "#2f93be",
+          "#76bdd8",
+          "#cde8f2"
+        ]
+      },
+      "accent": {
+        "role": "tertiary",
+        "displayName": "Signal Cyan",
+        "canonical": "#02aab0",
+        "tonalRamp": [
+          "#06282b",
+          "#083f43",
+          "#0a575b",
+          "#0d7378",
+          "#02aab0",
+          "#3fc3c8",
+          "#87dce0",
+          "#d2f1f3"
+        ]
+      },
+      "text-primary": {
+        "role": "neutral",
+        "displayName": "Midnight Ink",
+        "canonical": "#272341",
+        "tonalRamp": [
+          "#141222",
+          "#1b1930",
+          "#23203c",
+          "#2b2750",
+          "#272341",
+          "#504a72",
+          "#8a86a7",
+          "#d2d0e0"
+        ]
+      },
+      "surface-dark": {
+        "role": "neutral",
+        "displayName": "Anchor Charcoal",
+        "canonical": "#333333",
+        "tonalRamp": [
+          "#141414",
+          "#212121",
+          "#2d2d2d",
+          "#3a3a3a",
+          "#333333",
+          "#616161",
+          "#9b9b9b",
+          "#e0e0e0"
+        ]
+      },
+      "surface-light": {
+        "role": "neutral",
+        "displayName": "Paper White",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#3d3d3d",
+          "#5a5a5a",
+          "#767676",
+          "#939393",
+          "#b0b0b0",
+          "#cdcdcd",
+          "#e9e9e9",
+          "#ffffff"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero introduction and primary first impression."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section titles and major structure markers."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Project card headings and subsection anchors."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Main descriptive copy."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Footer/legal microcopy and auxiliary labels."
+      }
+    },
+    "shadows": [
+      {
+        "name": "thumbnail-base-lift",
+        "value": "0 6px 10px rgba(0, 0, 0, 0.08), 0 0 6px rgba(0, 0, 0, 0.05)",
+        "purpose": "Default project screenshot framing."
+      },
+      {
+        "name": "thumbnail-hover-lift",
+        "value": "0 12px 24px rgba(0, 0, 0, 0.12), 0 0 8px rgba(0, 0, 0, 0.06)",
+        "purpose": "Hover state paired with slight perspective tilt."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-cta",
+        "value": "cubic-bezier(0.19, 1, 0.22, 1)",
+        "purpose": "CTA fill and border reveal transitions."
+      },
+      {
+        "name": "ease-thumbnail-tilt",
+        "value": "cubic-bezier(0.155, 1.105, 0.295, 1.12)",
+        "purpose": "Project thumbnail perspective transition."
+      },
+      {
+        "name": "duration-reveal",
+        "value": "800ms",
+        "purpose": "Reveal wrappers fade-and-slide into view."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "600px"
+      },
+      {
+        "name": "md",
+        "value": "900px"
+      },
+      {
+        "name": "lg",
+        "value": "1200px"
+      },
+      {
+        "name": "xl",
+        "value": "1800px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Hero CTA Button",
+      "kind": "button",
+      "refersTo": "button-hero-default",
+      "description": "Primary section CTA with gradient-framed border and fill reveal on hover.",
+      "html": "<button class=\"ds-btn-hero\">WANNA KNOW MORE?</button>",
+      "css": ".ds-btn-hero{display:inline-block;position:relative;padding:0.8rem 1.6rem;font-family:Montserrat,ui-sans-serif,system-ui,sans-serif;font-size:1.6rem;font-weight:700;line-height:1;color:#016fa2;background:transparent;border:2px solid transparent;border-image:linear-gradient(135deg,#0250b0 0%,#016fa2 100%) 1;cursor:pointer;z-index:1;transition:all 0.6s cubic-bezier(0.19,1,0.22,1)}.ds-btn-hero::after{content:\"\";position:absolute;left:0;bottom:0;width:0;height:100%;background:linear-gradient(135deg,#0250b0 0%,#016fa2 100%);z-index:-1;transition:all 0.3s cubic-bezier(0.19,1,0.22,1)}.ds-btn-hero:hover::after{width:100%}.ds-btn-hero:hover{color:#ffffff}.ds-btn-hero:focus-visible{outline:2px solid #02aab0;outline-offset:3px}.ds-btn-hero:active{transform:translateY(1px)}"
+    },
+    {
+      "name": "Resume/Contact Outline Button",
+      "kind": "button",
+      "refersTo": "button-resume",
+      "description": "Inverse CTA used on dark/gradient sections, with white outline and white fill-hover.",
+      "html": "<button class=\"ds-btn-resume\">LET'S CHAT!</button>",
+      "css": ".ds-btn-resume{display:inline-block;position:relative;padding:0.8rem 1.6rem;font-family:Montserrat,ui-sans-serif,system-ui,sans-serif;font-size:1.6rem;font-weight:700;line-height:1;color:#ffffff;background:transparent;border:2px solid #ffffff;cursor:pointer;z-index:1;transition:all 0.6s cubic-bezier(0.19,1,0.22,1)}.ds-btn-resume::after{content:\"\";position:absolute;left:0;bottom:0;width:0;height:100%;background:#ffffff;z-index:-1;transition:all 0.3s cubic-bezier(0.19,1,0.22,1)}.ds-btn-resume:hover::after{width:100%}.ds-btn-resume:hover{color:#016fa2}.ds-btn-resume:focus-visible{outline:2px solid #ffffff;outline-offset:3px}.ds-btn-resume:active{transform:translateY(1px)}"
+    },
+    {
+      "name": "Section Title",
+      "kind": "custom",
+      "refersTo": "section-title",
+      "description": "Uppercase structural section anchor with large spacing below.",
+      "html": "<h2 class=\"ds-section-title\">PROJECTS</h2>",
+      "css": ".ds-section-title{margin:0 0 4.5rem;font-family:Montserrat,ui-sans-serif,system-ui,sans-serif;font-size:4rem;font-weight:700;line-height:normal;text-transform:uppercase;color:#272341}"
+    },
+    {
+      "name": "Project Thumbnail Card",
+      "kind": "card",
+      "refersTo": "project-thumbnail",
+      "description": "Proof artifact container with selective depth and tilt on hover.",
+      "html": "<a class=\"ds-project-link\" href=\"#\"><figure class=\"ds-project-thumbnail\"><img src=\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='800' height='500'%3E%3Crect width='800' height='500' fill='%23dfe7ef'/%3E%3C/svg%3E\" alt=\"Project preview\" /></figure></a>",
+      "css": ".ds-project-link{display:block;text-decoration:none}.ds-project-thumbnail{margin:0;border:none;border-radius:0.25rem;overflow:hidden;box-shadow:0 6px 10px rgba(0,0,0,0.08),0 0 6px rgba(0,0,0,0.05);transform:perspective(1000px) rotateX(0) rotateY(0);transition:transform 0.5s cubic-bezier(0.155,1.105,0.295,1.12),box-shadow 0.5s}.ds-project-thumbnail img{display:block;width:100%;height:auto}.ds-project-link:hover .ds-project-thumbnail{transform:perspective(1000px) rotateX(4deg) rotateY(-4deg) scale(1.02);box-shadow:0 12px 24px rgba(0,0,0,0.12),0 0 8px rgba(0,0,0,0.06)}.ds-project-link:focus-visible .ds-project-thumbnail{outline:2px solid #02aab0;outline-offset:4px}.ds-project-link:active .ds-project-thumbnail{transform:perspective(1000px) rotateX(1deg) rotateY(-1deg) scale(1.01)}"
+    },
+    {
+      "name": "Social Icon Link",
+      "kind": "nav",
+      "refersTo": "social-link",
+      "description": "Footer social action with centered icon and restrained hover lift.",
+      "html": "<a class=\"ds-social-link\" href=\"#\" aria-label=\"GitHub\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 .5a11.5 11.5 0 0 0-3.63 22.42c.58.1.79-.25.79-.57v-2.02c-3.22.7-3.9-1.37-3.9-1.37-.52-1.31-1.28-1.66-1.28-1.66-1.05-.7.08-.69.08-.69 1.16.08 1.77 1.19 1.77 1.19 1.03 1.75 2.71 1.25 3.37.95.1-.74.4-1.25.73-1.54-2.57-.29-5.27-1.28-5.27-5.71 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.18 1.19A11.1 11.1 0 0 1 12 6.8c1 .01 2.01.14 2.95.4 2.2-1.5 3.17-1.19 3.17-1.19.62 1.59.23 2.76.12 3.05.73.81 1.18 1.84 1.18 3.1 0 4.44-2.71 5.42-5.29 5.7.42.35.79 1.03.79 2.07v3.08c0 .32.21.67.8.56A11.5 11.5 0 0 0 12 .5\"/></svg></a>",
+      "css": ".ds-social-link{display:flex;align-items:center;justify-content:center;width:5rem;height:5rem;margin:1.6rem;color:#ffffff;text-decoration:none;transition:transform 0.2s ease-in}.ds-social-link svg{width:2.6rem;height:2.6rem;fill:currentColor}.ds-social-link:hover{transform:translateY(-2px)}.ds-social-link:focus-visible{outline:2px solid #ffffff;outline-offset:3px}.ds-social-link:active{transform:translateY(-1px)}"
+    },
+    {
+      "name": "Back To Top Control",
+      "kind": "nav",
+      "refersTo": "social-link",
+      "description": "Utility jump control using same icon-motion language as footer social actions.",
+      "html": "<a class=\"ds-back-to-top\" href=\"#hero\" aria-label=\"Back To Top\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 8.29 4.29 16 5.7 17.41 12 11.12l6.29 6.29L19.7 16 12 8.29z\"/></svg></a>",
+      "css": ".ds-back-to-top{display:inline-flex;align-items:center;justify-content:center;margin:1rem 0 1.6rem;color:#ffffff;text-decoration:none;transition:transform 0.2s ease-in}.ds-back-to-top svg{width:3rem;height:3rem;fill:currentColor}.ds-back-to-top:hover{transform:translateY(-2px)}.ds-back-to-top:focus-visible{outline:2px solid #ffffff;outline-offset:3px}.ds-back-to-top:active{transform:translateY(-1px)}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Signal Beacon",
+    "overview": "Direct, confident, and practical. Keep visual personality in the gradient accents while preserving fast scanability and low friction to contact.\n\nThe system keeps most surfaces flat and readable, then spends emphasis where proof and action matter: section transitions, gradient headline accents, and portfolio media previews. It is intentionally low-ornament in copy regions and selective with motion so the visitor can evaluate fit quickly and act.",
+    "keyCharacteristics": [
+      "High-contrast readability with restrained palette usage.",
+      "Gradient accents as identity signatures, not full-page decoration.",
+      "One-page section rhythm with clear visual breaks and direct CTAs.",
+      "Flat baseline with targeted lift on project media and interactive affordances."
+    ],
+    "rules": [
+      {
+        "name": "The Gradient-as-Signal Rule.",
+        "body": "Use gradient color only for identity accents and primary action framing; preserve flat fills for long-form readability.",
+        "section": "colors"
+      },
+      {
+        "name": "The Proof-Only Depth Rule.",
+        "body": "Spend depth almost exclusively on portfolio proof artifacts; keep informational surfaces flat.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep gradient treatments concentrated in hero text, hero/action button framing, and section transitions.",
+      "Do preserve the one-page section order and strong section title rhythm for fast scanning.",
+      "Do keep body copy at the established readable scale (`1.6rem`) and maintain high contrast against background surfaces.",
+      "Do keep depth selective, with strongest lift reserved for project media interactions.",
+      "Do keep reduced-motion behavior intact by allowing reveal content to appear without animation."
+    ],
+    "donts": [
+      "Don't introduce broad shadow systems across text/content regions that flatten the proof hierarchy.",
+      "Don't replace the blue/teal gradient identity with unrelated accent families.",
+      "Don't round all components globally; preserve mostly square edges with only slight media rounding.",
+      "Don't hide contact actions behind additional navigation layers or interaction steps.",
+      "Don't add dense visual ornament that competes with project evidence and direct contact intent."
+    ]
+  }
+}
